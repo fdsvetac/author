@@ -238,6 +238,8 @@ h2 { font-size: clamp(40px, 5vw, 68px); }
 }
 
 .author-copy em { color: var(--text); }
+.author-copy a { color: var(--accent); }
+.author-copy a:hover { text-decoration: underline; }
 
 .question-section {
   text-align: center;
